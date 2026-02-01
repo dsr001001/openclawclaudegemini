@@ -1,0 +1,65 @@
+{
+  "c6fe812b034e42c534522052ff89d99a19a15fc1e035590311ed6097122e7d90": {
+    "deviceId": "c6fe812b034e42c534522052ff89d99a19a15fc1e035590311ed6097122e7d90",
+    "publicKey": "nGEpvmO7CBjLD8Rwzu7a6DuCZmm5iY6zlP3BeQErZ5c",
+    "platform": "Linux x86_64",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "6278cac56a0c4303a6319478487948ba",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769948941808,
+        "lastUsedAtMs": 1769954082434
+      }
+    },
+    "createdAtMs": 1769948941808,
+    "approvedAtMs": 1769948941808
+  },
+  "c26c829758276a116b7af1c6c9aafbd2a151524137244f97d10c578b745a03d3": {
+    "deviceId": "c26c829758276a116b7af1c6c9aafbd2a151524137244f97d10c578b745a03d3",
+    "publicKey": "AIIRLS_U-7e0AXWIfR1qQf5jVDNBQ_9fIUnt0v8nKVc",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "ui",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "85f094bc912c4d80af2a90606acd3e9f",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769962100231,
+        "lastUsedAtMs": 1769967991458
+      }
+    },
+    "createdAtMs": 1769962100231,
+    "approvedAtMs": 1769962100231,
+    "displayName": "openclaw-tui"
+  }
+}

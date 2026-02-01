@@ -1,0 +1,107 @@
+{
+  "models": {
+    "providers": {
+      "ollama": {
+        "baseUrl": "http://localhost:11434/v1",
+        "api": "openai-completions",
+        "apiKey": "dummy-key-not-used",
+        "models": [
+          {
+            "id": "llama3.2:3b",
+            "name": "Llama 3.2 3B",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 131072,
+            "maxTokens": 4096
+          },
+          {
+            "id": "llama3.2:1b-4k",
+            "name": "Llama 3.2 1B (4k)",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 4096,
+            "maxTokens": 4096
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "timeoutSeconds": 1200,
+      "model": {
+        "primary": "ollama/llama3.2:1b-4k",
+        "fallbacks": [
+          "ollama/llama3.2:3b"
+        ]
+      },
+      "models": {
+        "ollama/llama3.2:3b": {
+          "alias": "llama",
+          "params": {
+            "temperature": 0.7,
+            "maxTokens": 4096
+          }
+        },
+        "ollama/llama3.2:1b-4k": {
+          "alias": "llama-lite",
+          "params": {
+            "temperature": 0.7,
+            "maxTokens": 4096
+          }
+        }
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "channels": {
+    "signal": {
+      "enabled": false,
+      "dmPolicy": "pairing",
+      "groupPolicy": "allowlist"
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "auth": {
+      "token": "openclaw-poc-token"
+    },
+    "controlUi": {
+      "enabled": true,
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "plugins": {
+    "entries": {
+      "signal": {
+        "enabled": false
+      }
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.1.30",
+    "lastTouchedAt": "2026-02-01T12:19:48.566Z"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "socket": {
+    "path": "/home/vboxuser/.openclaw/exec-approvals.sock",
+    "token": "8mTW2kavKtbLGeQ9FOhKt4ZmFMnfpKsp"
+  },
+  "defaults": {},
+  "agents": {}
+}
